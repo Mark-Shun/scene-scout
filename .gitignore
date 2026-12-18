@@ -19,6 +19,7 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+.pytest_cache/
 
 # Virtual environments
 .venv/
@@ -30,6 +31,11 @@ ENV/
 *.db
 *.sqlite
 *.sqlite3
+*.scoutdb
+*.scoutdb-wal
+*.scoutdb-shm
+*.scdb
+*.scoutpack
 
 # IDE
 .vscode/
@@ -45,9 +51,16 @@ Thumbs.db
 # Model cache
 .cache/
 models/
+.trt_cache/
+.ov_cache/
 
 # Configuration
 *.json
 
+# Generic files
+*.lnk
+*.log
+
 # Scene Scout specific folder
 temp/
+.install_state
