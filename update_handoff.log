@@ -1,0 +1,65 @@
+Applying Scene Scout Update...
+        1 dir(s) moved.
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\.gitattributes
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\.gitignore
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\CHANGELOG.md
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\CONTRIBUTING.md
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\LICENSE
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\linux-install.sh
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\linux-scene-scout-cli.sh
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\linux-scene-scout.sh
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\mac-install.sh
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\mac-scene-scout-cli.command
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\mac-scene-scout.command
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\pyproject.toml
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\README.md
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\uv.lock
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\windows-install.bat
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\windows-scene-scout-cli.bat
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\windows-scene-scout.bat
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\.github\FUNDING.yml
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\licenses\FFMPEG.txt
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\licenses\PYSIDE6.txt
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\licenses\VLC.txt
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\logo\logo.txt
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\logo\scene-scout-logo.ico
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\logo\scene-scout-logo.png
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\logo\scene-scout-text-logo.png
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\big-buck-bunny-search.webp
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\computer-monitor-search.webp
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\export-car-scene.webp
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\frog-suit-search.webp
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\glowing-eye-search.webp
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\install-options-linux.png
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\install-options-mac.png
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\install-options-windows.png
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\screenshots\pink-flower-pedals-search.webp
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\default_light.qss
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\fruitiger_aero.qss
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\luna_blue.qss
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\matrix.qss
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\qt_material_overlay.css
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\sakura.qss
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\ubuntu.qss
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\assets\themes\win2k.qss
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\cli.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\config.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\database.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\gui.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\gui_utils.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\model_loader.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\processing.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\scenescout.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\update_checker.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\update_manager.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\utils.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\workers.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\exporters\base_exporter.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\exporters\bulk_exporter.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\exporters\single_exporter.py
+C:\Users\marks\AppData\Local\Temp\scenescout_update_bj9u80xd\scene-scout\src\exporters\__init__.py
+58 File(s) copied
+Synchronizing dependencies...
+Resolved 127 packages in 2ms
+Checked 60 packages in 14ms
+The batch file cannot be found.

@@ -1,477 +1,559 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scene Scout - Natural Language Video Scene Search</title>
-    <meta name="description" content="A natural language scene search tool powered by Google's SigLIP 2 model. Search through your local video collection using text descriptions or image similarity.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scene Scout - Local Video Scene Search</title>
+  <meta name="description" content="Local video scene search tool using Google's SigLIP 2 model. Search indexed video collections by text description or reference image, preview matches, trim scenes, and export clips offline.">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://mark-shun.github.io/scene-scout/">
-    <meta property="og:title" content="Scene Scout - Natural Language Video Scene Search">
-    <meta property="og:description" content="Search through your local video collection using text queries or image similarity, powered by Google's SigLIP 2 model.">
-    <meta property="og:image" content="https://mark-shun.github.io/scene-scout/assets/screenshots/scene-scout-search-video-scenes-preview.webp">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mark-shun.github.io/scene-scout/">
+  <meta property="og:title" content="Scene Scout - Local Video Scene Search">
+  <meta property="og:description" content="Local video scene search tool using Google's SigLIP 2 model. Search indexed video collections by text description or reference image, preview matches, trim scenes, and export clips offline.">
+  <meta property="og:image" content="https://mark-shun.github.io/scene-scout/assets/screenshots/big-buck-bunny-search.webp">
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Scene Scout - Natural Language Video Scene Search">
-    <meta name="twitter:description" content="Search through your local video collection using text queries or image similarity, powered by Google's SigLIP 2 model.">
-    <meta name="twitter:image" content="https://mark-shun.github.io/scene-scout/assets/screenshots/scene-scout-search-video-scenes-preview.webp">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scene Scout - Local Video Scene Search">
+  <meta name="twitter:description" content="Local video scene search tool using Google's SigLIP 2 model. Search indexed video collections by text description or reference image, preview matches, trim scenes, and export clips offline.">
+  <meta name="twitter:image" content="https://mark-shun.github.io/scene-scout/assets/screenshots/big-buck-bunny-search.webp">
 
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="https://mark-shun.github.io/scene-scout/assets/logo/scene-scout-logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" type="image/png" href="assets/logo/scene-scout-logo.png">
+
+  <!-- Fonts for Editing Deck -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <button class="menu-toggle" aria-label="Toggle menu">
-        <i class="fa-solid fa-bars"></i>
-    </button>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#hero" class="brand-link">
+        <img src="assets/logo/scene-scout-logo.png" alt="" class="brand-icon" width="30" height="30">
+        <span class="brand-name">Scene Scout</span>
+      </a>
 
-    <nav class="sidebar">
-        <div class="sidebar-brand">
-            <h1>Scene Scout</h1>
-            <p>Video Scene Search Tool</p>
-        </div>
-        <div class="sidebar-nav">
-            <ul>
-                <li><a href="#hero" class="active"><i class="fa-solid fa-house"></i> Home</a></li>
-                <li><a href="#video"><i class="fa-brands fa-youtube"></i> Video</a></li>
-                <li><a href="#features"><i class="fa-regular fa-star"></i> Features</a></li>
-                <li><a href="#screenshots"><i class="fa-solid fa-images"></i> Screenshots</a></li>
-                <li><a href="#usage"><i class="fa-solid fa-circle-question"></i> How to Use</a></li>
-                <li><a href="#install"><i class="fa-solid fa-download"></i> Installation</a></li>
-                <li><a href="#author"><i class="fa-solid fa-circle-info"></i> About</a></li>
-            </ul>
-        </div>
-        <div class="sidebar-footer">
-            <a href="https://github.com/Mark-Shun/scene-scout/releases/latest/download/scene-scout.zip" target="_blank">
-                <i class="fa-solid fa-arrow-down-to-bracket"></i> Download Latest
-            </a>
-        </div>
-    </nav>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#hero" class="nav-link is-active">Overview</a>
+        <a href="#highlights" class="nav-link">Capabilities</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#workflow" class="nav-link">Workflow</a>
+        <a href="#install" class="nav-link">Install</a>
+        <a href="#walkthrough" class="nav-link">Walkthrough</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
 
-    <main class="main-content">
-        <section id="hero" class="hero">
-            <img src="https://mark-shun.github.io/scene-scout/assets/logo/scene-scout-text-logo.png" alt="Scene Scout Logo" class="hero-logo">
-            <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/big-buck-bunny-search.webp" alt="Scene Scout search results preview" class="hero-screenshot screenshot-click" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/big-buck-bunny-search.webp">
-            <p class="hero-tagline">
-                Search through your local video collection using natural language queries or image similarity, powered by Google's SigLIP 2 model.
-            </p>
-            <div class="hero-badges">
-                <a href="https://github.com/Mark-Shun/scene-scout/releases/latest">
-                    <img src="https://img.shields.io/github/v/release/Mark-Shun/scene-scout?style=for-the-badge&label=release" alt="Latest Release">
-                </a>
-                <a href="https://github.com/Mark-Shun/scene-scout/blob/main/LICENSE">
-                    <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="License MIT">
-                </a>
-                <a href="https://github.com/Mark-Shun/scene-scout/stargazers">
-                    <img src="https://img.shields.io/github/stars/Mark-Shun/scene-scout?style=for-the-badge&color=yellow" alt="Stars">
-                </a>
-                <a href="https://github.com/Mark-Shun/scene-scout/releases">
-                    <img src="https://img.shields.io/github/downloads/Mark-Shun/scene-scout/total?style=for-the-badge&label=downloads" alt="Downloads">
-                </a>
-                <a href="https://ko-fi.com/sonicfreak1111">
-                    <img src="https://img.shields.io/badge/ko--fi-donate-FF5E5B?logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" />
-                </a>
-            </div>
-            <a href="https://github.com/Mark-Shun/scene-scout/releases/latest/download/scene-scout.zip" class="download-btn" target="_blank">
-                <i class="fa-solid fa-download"></i>
-                Download Latest Release
-            </a>
-        </section>
+      <div class="header-actions">
+        <a href="https://github.com/Mark-Shun/scene-scout/releases/latest/download/scene-scout.zip" id="nav-download-btn" class="btn btn-primary nav-cta" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Download</span>
+        </a>
 
-        <section id="video" class="section">
-            <div class="section-content">
-            <h2 class="section-title"><span class="glass-pill">Video Showcase</span></h2>
-            <p class="section-subtitle">This video showcases Scene Scout and its features, it also covers how it works and how to install it. <br>Though most up-to-date information is found here on the site or on Github.</p>
-            <div class="video-container">
-                <iframe width="100%" height="500" src="https://www.youtube-nocookie.com/embed/tSdQY1QkQ9g" title="Scene Scout Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            </div>
-            </div>
-        </section>
-
-        <section id="features" class="section">
-            <div class="section-content">
-            <h2 class="section-title"><span class="glass-pill">Features</span></h2>
-            <p class="section-subtitle">Various functions to find the scenes you are looking for...</p>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
-                    <h3 class="feature-title">Natural Language Search</h3>
-                    <p class="feature-description">Find video scenes using text descriptions. Simply type what you are looking for and get results.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-image"></i></div>
-                    <h3 class="feature-title">Image-to-Scene Search</h3>
-                    <p class="feature-description">Use a reference image to find similar scenes in your video collection with visual similarity matching.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-database"></i></div>
-                    <h3 class="feature-title">Database & Queue management system</h3>
-                    <p class="feature-description">Search through multiple databases at once. Also queue up different files and folders to process.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-film"></i></div>
-                    <h3 class="feature-title">Video Playback and Export</h3>
-                    <p class="feature-description">Watch scenes play out directly in the GUI. And export a selected scene to a seperate video file.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-desktop"></i></div>
-                    <h3 class="feature-title">Multiplatform Support</h3>
-                    <p class="feature-description">Works on Windows, Linux, and Mac with automated install scripts for easy setup.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
-                    <h3 class="feature-title">GPU Acceleration</h3>
-                    <p class="feature-description">Supports CUDA, TensorRT, DML, Intel Arc/Xe, AMD ROCm, and Apple MPS for fast processing.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-file-shield"></i></div>
-                    <h3 class="feature-title">Local Portable Database</h3>
-                    <p class="feature-description">Local efficient embedding storage with scene data and thumbnails. There is functionality to store the database in a file together with video files as well (shareable between devices and users).</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-terminal"></i></div>
-                    <h3 class="feature-title">CLI &amp; Interactive Mode</h3>
-                    <p class="feature-description">Interact with Scene Scout through the terminal. Run searches, index media, and export results as JSON. Includes an interactive REPL with tab completion, command history, and scripting support for automation.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fa-solid fa-plane-slash"></i></div>
-                    <h3 class="feature-title">Run Offline</h3>
-                    <p class="feature-description">After the initial download of the model and dependencies, Scene Scout runs completely offline on your own system. No internet connection required for searching or indexing.</p>
-                </div>
-            </div>
-            </div>
-        </section>
-
-        <section id="screenshots" class="section">
-            <div class="section-content">
-            <h2 class="section-title"><span class="glass-pill">Screenshots</span></h2>
-            <p class="section-subtitle">A few example screenshots of the tool in action</p>
-            <div class="screenshot-grid">
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/computer-monitor-search.webp">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/computer-monitor-search.webp" alt="Computer Monitor Search">
-                    <div class="screenshot-caption">Text query: computer monitor with a glowing screen</div>
-                </div>
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/frog-suit-search.webp">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/frog-suit-search.webp" alt="Frog Suit Search">
-                    <div class="screenshot-caption">Text query: wearing a frog costume</div>
-                </div>
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/glowing-eye-search.webp">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/glowing-eye-search.webp" alt="Glowing Eye Search">
-                    <div class="screenshot-caption">Text query: yellow glowing eye</div>
-                </div>
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/pink-flower-pedals-search.webp">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/pink-flower-pedals-search.webp" alt="Pink Flower Pedals Search">
-                    <div class="screenshot-caption">Text query: pink flower pedals flowing in the air</div>
-                </div>
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/interactive-cli-json-data.png">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/interactive-cli-json-data.png" alt="Interactive CLI interface showing JSON output from database">
-                    <div class="screenshot-caption">CLI Text query: person wearing frog costume</div>
-                </div>
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/export-car-scene.webp">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/export-car-scene.webp" alt="Exporting a scene to a video file">
-                    <div class="screenshot-caption">Exporting a chosen scene to a video file</div>
-                </div>
-            </div>
-            <h3 style="margin-top: 2.5rem; font-size: 1.2rem; font-weight: 600;">Installation Screenshots</h3>
-            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">Automated installation scripts for the different platforms</p>
-            <div class="screenshot-grid" style="grid-template-columns: repeat(3, 1fr);">
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/install-options-windows.png">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/install-options-windows.png" alt="Windows Installation Options">
-                    <div class="screenshot-caption">Windows installation options</div>
-                </div>
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/install-options-linux.png">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/install-options-linux.png" alt="Linux Installation Options">
-                    <div class="screenshot-caption">Linux installation options</div>
-                </div>
-                <div class="screenshot-card" data-full="https://mark-shun.github.io/scene-scout/assets/screenshots/install-options-mac.png">
-                    <img src="https://mark-shun.github.io/scene-scout/assets/screenshots/install-options-mac.png" alt="Mac Installation Options">
-                    <div class="screenshot-caption">Mac installation options</div>
-                </div>
-            </div>
-            </div>
-        </section>
-
-        <section id="usage" class="section">
-            <div class="section-content">
-            <h2 class="section-title"><span class="glass-pill">How to Use</span></h2>
-            <p class="section-subtitle">When opening the GUI, you can follow the next few steps to start searching for scenes</p>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker">1</div>
-                    <div class="timeline-content">
-                        <h3 class="timeline-title">Launch</h3>
-                        <p class="timeline-description">After installing with the install script, start Scene Scout using the GUI or CLI script. On first launch the vision model downloads automatically.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">2</div>
-                    <div class="timeline-content">
-                        <h3 class="timeline-title">Database</h3>
-                        <p class="timeline-description">Create a new database via <strong>Database &rarr; Create New</strong> or drag and drop a database file onto the GUI.
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">3</div>
-                    <div class="timeline-content">
-                        <h3 class="timeline-title">Add to queue</h3>
-                        <p class="timeline-description">You can add multiple files and/or folder to the queue to be processed. To get an overview of the current queue click on the <strong>Inspect Queue</strong> button.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">4</div>
-                    <div class="timeline-content">
-                        <h3 class="timeline-title">Index Media</h3>
-                        <p class="timeline-description">Click <strong>Process Media Folder</strong> to extract scenes and build embeddings for all the files in the queue. This may take a while depending on your collection size, hardware and selected option during installation. Only new or modified files are processed on subsequent runs.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">5</div>
-                    <div class="timeline-content">
-                        <h3 class="timeline-title">Search</h3>
-                        <p class="timeline-description">Enter a text description in the search field, load a reference image, or combine both for a multimodal query. Press Enter or click <strong>Search Scene</strong>. This can be performed for one or multiple loaded databases at once.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker">6</div>
-                    <div class="timeline-content">
-                        <h3 class="timeline-title">Browse &amp; Play</h3>
-                        <p class="timeline-description">Scroll through ranked results with similarity scores. Click on any result to play the scene directly in the built-in video viewer.</p>
-                    </div>
-                </div>
-                                <div class="timeline-item">
-                    <div class="timeline-marker">7</div>
-                    <div class="timeline-content">
-                        <h3 class="timeline-title">Export scene</h3>
-                        <p class="timeline-description">If you have found just the right scene. Then you can export it to a seperate file by clicking on the <strong>Export Scene</strong> button.</p>
-                    </div>
-                </div>
-            </div>
-            </div>
-        </section>
-
-        <section id="install" class="section">
-            <div class="section-content">
-            <h2 class="section-title"><span class="glass-pill">Installation</span></h2>
-            <p class="section-subtitle">Get up and running in three simple steps</p>
-            <div class="install-steps">
-                <div class="install-step">
-                    <div class="step-number">1</div>
-                    <h3 class="step-title">Download</h3>
-                    <p class="step-description">Get the latest release from GitHub or clone the repository</p>
-                    <div class="code-block">git clone https://github.com/Mark-Shun/scene-scout</div>
-                </div>
-                <div class="install-step">
-                    <div class="step-number">2</div>
-                    <h3 class="step-title">Install</h3>
-                    <p class="step-description">Run the install script to set up UV, Python, VLC, and dependencies</p>
-                    <div class="code-block">Windows: windows-install.bat<br>Linux: ./linux-install.sh<br>Mac: ./mac-install.sh</div>
-                </div>
-                <div class="install-step">
-                    <div class="step-number">3</div>
-                    <h3 class="step-title">Launch</h3>
-                    <p class="step-description">Start Scene Scout GUI and begin searching your video collection</p>
-                    <div class="code-block">Windows: windows-scene-scout.bat<br>Linux: ./linux-scene-scout.sh<br>Mac: ./mac-scene-scout.command</div>
-                </div>
-            </div>
-            <div class="gpu-subsection">
-                <h3 class="gpu-subsection-title">GPU Acceleration</h3>
-                <p class="gpu-subtitle">During installation you can choose the acceleration method that matches your hardware. Select the option below that applies to your system.</p>
-                <div class="gpu-grid">
-                    <div class="gpu-card">
-                        <div class="gpu-name">CUDA</div>
-                        <div class="gpu-badge">NVIDIA GPU</div>
-                        <p class="gpu-description">Recommended for all NVIDIA graphics cards. Best overall performance and compatibility.</p>
-                    </div>
-                    <div class="gpu-card">
-                        <div class="gpu-name">TensorRT</div>
-                        <div class="gpu-badge">NVIDIA GPU</div>
-                        <p class="gpu-description">Maximum inference speed with additional NVIDIA-only optimization.</p>
-                    </div>
-                    <div class="gpu-card">
-                        <div class="gpu-name">DirectML</div>
-                        <div class="gpu-badge">AMD / Intel (Windows)</div>
-                        <p class="gpu-description">GPU acceleration for AMD Radeon and Intel integrated graphics on Windows systems.</p>
-                    </div>
-                    <div class="gpu-card">
-                        <div class="gpu-name">Intel XPU</div>
-                        <div class="gpu-badge">Intel Arc / Xe</div>
-                        <p class="gpu-description">Dedicated acceleration option for Intel Arc and Xe graphics cards.</p>
-                    </div>
-                    <div class="gpu-card">
-                        <div class="gpu-name">AMD ROCm</div>
-                        <div class="gpu-badge">AMD GPU (Linux)</div>
-                        <p class="gpu-description">GPU acceleration for AMD graphics cards on Linux systems. Not available on Windows.</p>
-                    </div>
-                    <div class="gpu-card">
-                        <div class="gpu-name">Apple MPS</div>
-                        <div class="gpu-badge">Apple Silicon</div>
-                        <p class="gpu-description">Accelerated processing on M1/M2/M3 Macs. Select the CPU option during install for MPS support.</p>
-                    </div>
-                    <div class="gpu-card">
-                        <div class="gpu-name">CPU</div>
-                        <div class="gpu-badge">All Systems</div>
-                        <p class="gpu-description">Universal fallback that works on any hardware. Slower than GPU options but requires no special setup.</p>
-                    </div>
-                </div>
-            </div>
-            </div>
-        </section>
-
-        <section id="help" class="section">
-            <div class="section-content">
-            <h2 class="section-title"><span class="glass-pill">Need Help?</span></h2>
-            <p class="section-subtitle">Running into issues or have a question?</p>
-            <div class="help-card">
-                <div class="help-content">
-                    <i class="fa-solid fa-circle-question help-icon"></i>
-                    <p class="help-text">If you run into problems, encounter bugs, or want to request a feature (pull requests welcome), please create an issue on the GitHub repository. Check existing issues first to avoid duplicates.</p>
-                    <a href="https://github.com/Mark-Shun/scene-scout/issues" class="help-link" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                        Open an Issue on GitHub
-                    </a>
-                </div>
-            </div>
-            </div>
-        </section>
-
-        <section id="author" class="section">
-            <div class="section-content">
-            <h2 class="section-title"><span class="glass-pill">About</span></h2>
-            <p class="section-subtitle">Created by Mark-Shun / Sonicfreak<br>Forked from Gabrjiele's SigLip 2 NaFlex Project</p>
-            <div class="author-info">
-                <p>
-                    Scene Scout is a natural language scene search tool powered by Google's SigLIP 2 model with NaFlex architecture. This project has been forked from <a href="https://github.com/Gabrjiele/siglip2-naflex-search" target="_blank">Gabrjiele's open source SigLip 2 NaFlex project</a>, with a focus shift to specifically searching for scenes through natural language queries.
-                </p>
-                <p>
-                    Icon and logo made by <a href="https://4miwo.carrd.co/" target="_blank">Miwo</a>
-                </p>
-                <p>
-                    Thanks to <a href="https://github.com/Zarxrax" target="_blank">Zarxrax</a> for helping out with UV.
-                </p>
-                <div class="author-links">
-                    <a href="https://github.com/Mark-Shun/scene-scout" class="author-link" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                        GitHub Repository
-                    </a>
-                    <a href="https://codeberg.org/Mark-Shun/scene-scout" class="author-link" target="_blank">
-                        <i class="fa-solid fa-code-branch"></i>
-                        Codeberg Mirror
-                    </a>
-                    <a href="https://gitlab.com/Mark-Shun/scene-scout" class="author-link" target="_blank">
-                        <i class="fa-solid fa-code-branch"></i>
-                        Gitlab Mirror
-                    </a>
-                    <a href="https://www.youtube.com/@sonicfreak1111" class="author-link" target="_blank">
-                        <i class="fa-brands fa-youtube"></i>
-                        YouTube Channel
-                    </a>
-                </div>
-            </div>
-            </div>
-        </section>
-
-        <footer class="footer">
-            <p>Scene Scout is licensed under the <a href="https://github.com/Mark-Shun/scene-scout/blob/main/LICENSE" target="_blank">MIT License</a>. Created by <a href="https://github.com/Mark-Shun" target="_blank">Mark-Shun / <a href="https://www.youtube.com/@sonicfreak1111" target="_blank">Sonicfreak1111</a>.</p>
-            <a href="https://ko-fi.com/sonicfreak1111" class="support-btn" target="_blank">
-                <i class="fa-solid fa-mug-hot"></i> Support on Ko-fi
-            </a>
-        </footer>
-    </main>
-
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
-        <img src="" alt="Expanded screenshot" id="lightbox-img">
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <script>
-        const sidebar = document.querySelector('.sidebar');
-        const menuToggle = document.querySelector('.menu-toggle');
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImg = document.getElementById('lightbox-img');
-        const lightboxClose = document.querySelector('.lightbox-close');
+  <main>
+    <!-- Section 1: Hero, Query Viewfinder & Platform Support -->
+    <section id="hero" class="hero section">
+      <div class="container">
+        <div class="hero-intro">
+          <div class="hero-logo-wrap">
+            <img src="assets/logo/scene-scout-text-logo.png" alt="Scene Scout" class="hero-logo">
+          </div>
 
-        menuToggle.addEventListener('click', () => {
-            sidebar.classList.toggle('open');
-        });
+          <h1 class="hero-title">Local video scene search by text or reference image</h1>
 
-        document.querySelectorAll('.sidebar-nav a').forEach(link => {
-            link.addEventListener('click', () => {
-                sidebar.classList.remove('open');
-                document.querySelectorAll('.sidebar-nav a').forEach(l => l.classList.remove('active'));
-                link.classList.add('active');
-            });
-        });
+          <p class="hero-subtitle">
+            Scene Scout indexes local video files into a SQLite database using Google's SigLIP 2 model. Query by text description or reference image, review matches in the built-in player, trim the segment, and export it offline.
+          </p>
 
-        document.querySelectorAll('.screenshot-card').forEach(card => {
-            card.addEventListener('click', () => {
-                lightboxImg.src = card.dataset.full;
-                lightbox.classList.add('active');
-                document.body.style.overflow = 'hidden';
-            });
-        });
+          <div class="hero-cta-row">
+            <a href="https://github.com/Mark-Shun/scene-scout/releases/latest/download/scene-scout.zip" id="hero-download-btn" class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download Latest Release</span>
+            </a>
+            <a href="https://github.com/Mark-Shun/scene-scout" class="btn btn-secondary btn-lg" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>View on GitHub</span>
+            </a>
+          </div>
 
-        document.querySelectorAll('.screenshot-click').forEach(img => {
-            img.addEventListener('click', () => {
-                lightboxImg.src = img.dataset.full || img.src;
-                lightbox.classList.add('active');
-                document.body.style.overflow = 'hidden';
-            });
-        });
+          <div class="hero-badges" aria-label="Project badges">
+            <a href="https://github.com/Mark-Shun/scene-scout/releases/latest" target="_blank" rel="noopener">
+              <img src="https://img.shields.io/github/v/release/Mark-Shun/scene-scout?style=for-the-badge&label=release" alt="Latest Release">
+            </a>
+            <a href="https://github.com/Mark-Shun/scene-scout/blob/main/LICENSE" target="_blank" rel="noopener">
+              <img src="https://img.shields.io/badge/license-GPL--3.0-green?style=for-the-badge" alt="License GPL-3.0">
+            </a>
+            <a href="https://github.com/Mark-Shun/scene-scout/stargazers" target="_blank" rel="noopener">
+              <img src="https://img.shields.io/github/stars/Mark-Shun/scene-scout?style=for-the-badge&color=yellow" alt="GitHub Stars">
+            </a>
+            <a href="https://github.com/Mark-Shun/scene-scout/releases" target="_blank" rel="noopener">
+              <img src="https://img.shields.io/github/downloads/Mark-Shun/scene-scout/total?style=for-the-badge&label=downloads" alt="Total Downloads">
+            </a>
+            <a href="https://ko-fi.com/sonicfreak1111" target="_blank" rel="noopener">
+              <img src="https://img.shields.io/badge/ko--fi-donate-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi">
+            </a>
+          </div>
+        </div>
 
-        const closeLightbox = () => {
-            lightbox.classList.remove('active');
-            document.body.style.overflow = '';
-        };
+        <!-- Interactive Query Viewfinder -->
+        <div class="viewfinder-card" id="viewfinder-card">
+          <div class="viewfinder-bar">
+            <div class="vf-search-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <span class="vf-query-label">Query:</span>
+              <span id="active-query-text" class="vf-query-value">A purple butterfly</span>
+            </div>
+          </div>
 
-        lightboxClose.addEventListener('click', closeLightbox);
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox) closeLightbox();
-        });
+          <div class="query-chips" role="tablist" aria-label="Example scene search queries">
+            <button type="button" class="query-chip is-active" role="tab" aria-selected="true" data-index="0">A purple butterfly</button>
+            <button type="button" class="query-chip" role="tab" aria-selected="false" data-index="1">Racing with sparks</button>
+            <button type="button" class="query-chip" role="tab" aria-selected="false" data-index="2">Yellow glowing eye</button>
+            <button type="button" class="query-chip" role="tab" aria-selected="false" data-index="3">Wearing a frog costume</button>
+            <button type="button" class="query-chip" role="tab" aria-selected="false" data-index="4">Blue glowing monitor</button>
+          </div>
 
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') closeLightbox();
-        });
+          <button type="button" class="viewfinder-stage" id="viewfinder-stage" data-full="assets/screenshots/big-buck-bunny-search.webp" data-caption="Query: A purple butterfly (Big Buck Bunny demo database)" aria-label="Zoom screenshot for current query">
+            <img src="assets/screenshots/big-buck-bunny-search.webp" alt="Scene Scout search results for A purple butterfly" id="viewfinder-img">
+            <span class="zoom-hint">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              <span>Click to zoom</span>
+            </span>
+          </button>
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    document.querySelectorAll('.sidebar-nav a').forEach(link => {
-                        link.classList.remove('active');
-                        if (link.getAttribute('href') === `#${entry.target.id}`) {
-                            link.classList.add('active');
-                        }
-                    });
-                }
-            });
-        }, { threshold: 0.3 });
+          <div class="viewfinder-footer">
+            <p id="viewfinder-caption" class="vf-caption">Query: A purple butterfly (Big Buck Bunny demo database)</p>
+            <span class="vf-tip">Select a query above to view the corresponding search output.</span>
+          </div>
+        </div>
 
-        document.querySelectorAll('section[id]').forEach(section => {
-            observer.observe(section);
-        });
+        <!-- Supported Platforms & Hardware Acceleration -->
+        <div class="compat-strip" aria-label="Supported platforms and GPU backends">
+          <div class="compat-group">
+            <span class="compat-label">Supported Platforms</span>
+            <div class="compat-pills">
+              <span class="compat-pill">Windows</span>
+              <span class="compat-pill">Linux</span>
+              <span class="compat-pill">macOS (Apple Silicon, experimental Intel)</span>
+            </div>
+          </div>
+          <div class="compat-group">
+            <span class="compat-label">Acceleration Backends</span>
+            <div class="compat-pills">
+              <span class="compat-pill accent">NVIDIA CUDA &amp; TensorRT</span>
+              <span class="compat-pill">AMD ROCm (Linux)</span>
+              <span class="compat-pill">DirectML (Windows)</span>
+              <span class="compat-pill">Intel Arc / Xe (XPU)</span>
+              <span class="compat-pill">Apple MPS</span>
+              <span class="compat-pill">CPU</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        const directUrl = 'https://github.com/Mark-Shun/scene-scout/releases/latest/download/scene-scout.zip';
-        const fallbackUrl = 'https://github.com/Mark-Shun/scene-scout/releases/latest';
-        const downloadBtn = document.querySelector('.download-btn');
-        const sidebarDownload = document.querySelector('.sidebar-footer a');
+    <div class="section-divider" aria-hidden="true"></div>
 
-        fetch('https://api.github.com/repos/Mark-Shun/scene-scout/releases/latest')
-            .then(res => res.json())
-            .then(data => {
-                const assetExists = data.assets.some(a => a.name === 'scene-scout.zip');
-                if (!assetExists) {
-                    downloadBtn.href = fallbackUrl;
-                    sidebarDownload.href = fallbackUrl;
-                }
-            })
-            .catch(() => {
-                downloadBtn.href = fallbackUrl;
-                sidebarDownload.href = fallbackUrl;
-            });
-    </script>
+    <!-- Section 2: Core Capabilities -->
+    <section id="highlights" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 | Capabilities</span>
+          <h2 class="section-title">Core capabilities</h2>
+          <p class="section-subtitle">Index a video collection once, query the database by text or image, and export the matching segments.</p>
+        </div>
 
+        <div class="highlights-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3>Text and image search</h3>
+            <p>Query indexed scenes with text descriptions, a reference image, or both combined. Duplicate scene filtering hides repeated shots such as intros and outros.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <h3>Playback, trimming, and export</h3>
+            <p>Play matched scenes inside the window with VLC, adjust In and Out points on the timeline, and export single or multiple clips through FFmpeg.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="8" y1="4" x2="8" y2="20"/><line x1="16" y1="4" x2="16" y2="20"/></svg>
+            </div>
+            <h3>Scene detection and indexing queue</h3>
+            <p>Add individual files or folders to a persistent queue with pause and resume support. Choose between TransNetV2 neural scene detection and a faster I-frame mode.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <h3>Local storage and portable archives</h3>
+            <p>Video files remain on your machine and the application runs offline after setup. Load multiple databases at once or pack databases and videos into a <code>.scdb</code> archive.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+            </div>
+            <h3>Themes and built-in walkthrough</h3>
+            <p>Includes various interface themes ranging from dark and light layouts to retro styles, it's also possible to write your own theme.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <h3>CLI and interactive shell</h3>
+            <p>Run indexing, search, and export operations from the command line, write JSON output for scripts, or use the interactive REPL without reloading the model between queries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- Section 3: Interface Views -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 | Gallery</span>
+          <h2 class="section-title">Interface views</h2>
+          <p class="section-subtitle">Screenshots of the main views and dialogs.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/start-page.webp" data-caption="Start screen with controls to create or load a database, start the walkthrough tour, or open the bug reporter">
+            <div class="shot-media">
+              <img src="assets/screenshots/start-page.webp" alt="Scene Scout Quick Start card with Create Database, Load Database, and Start Walkthrough Tour buttons">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>Start screen</strong>
+              <span>Controls to create or load a database, start the walkthrough tour, or open the bug reporter.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/queue-indexing-panel.webp" data-caption="Queue and Indexing tab with drag-and-drop queue, detector, and quality controls">
+            <div class="shot-media">
+              <img src="assets/screenshots/queue-indexing-panel.webp" alt="Scene Scout Queue and Indexing tab with drag-and-drop queue and indexing controls">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>Queue and Indexing tab</strong>
+              <span>Drag-and-drop media queue with detector and quality controls.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/pink-flower-pedals-search.webp" data-caption="Export found scenes to video files">
+            <div class="shot-media">
+              <img src="assets/screenshots/pink-flower-pedals-search.webp" alt="Scene Scout export a single scene or bulk export">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>Scene Export</strong>
+              <span>Export chosen scenes to video files.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/image-reference-search.webp" data-caption="Search for scenes with a reference image">
+            <div class="shot-media">
+              <img src="assets/screenshots/image-reference-search.webp" alt="Scene Scout find scenes with reference image">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>Reference image search</strong>
+              <span>Search for scenes with a reference image.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/database-panel.webp" data-caption="Manage Scene Scout database files in the app">
+            <div class="shot-media">
+              <img src="assets/screenshots/database-panel.webp" alt="Scene Scout database management">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>Database management</strong>
+              <span>Access scene scout database files and manage them in the app.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/cli-commands.webp" data-caption="Run Scene Scout through the CLI">
+            <div class="shot-media">
+              <img src="assets/screenshots/cli-commands.webp" alt="Run Scene Scout through the CLI">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>CLI and JSON output</strong>
+              <span>Run Scene Scout through the CLI with terminal REPL support.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- Section 4: Workflow -->
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 | Workflow</span>
+          <h2 class="section-title">Basic workflow</h2>
+          <p class="section-subtitle">Indexing and search run locally on your machine.</p>
+        </div>
+
+        <div class="steps-row">
+          <article class="step-card">
+            <div class="step-num mono">01</div>
+            <h3>Index media</h3>
+            <p>Create a database, add video files or folders to the queue, and run indexing to split scenes and store embeddings.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num mono">02</div>
+            <h3>Search scenes</h3>
+            <p>Enter a text description, load a reference image, or combine both to rank matching scenes across your active databases.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-num mono">03</div>
+            <h3>Preview and export</h3>
+            <p>Play the result in the built-in viewer, adjust the In and Out markers if needed, and export the segment as a video file.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- Section 5: Installation -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 | Installation</span>
+          <h2 class="section-title">Installation</h2>
+          <p class="section-subtitle">The setup script installs UV, Python, VLC, and required packages, and detects the recommended backend for your GPU.</p>
+        </div>
+        
+        <div class="install-stack">
+          <article class="install-card">
+            <div class="install-head">
+              <span class="install-badge mono">Step 1</span>
+              <h3>Download</h3>
+            </div>
+            <p>Download the latest release zip archive from GitHub and extract it to a folder.</p>
+            <div class="install-download-row">
+              <a href="https://github.com/Mark-Shun/scene-scout/releases/latest/download/scene-scout.zip" id="install-download-btn" class="btn btn-primary" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download ZIP</span>
+              </a>
+            </div>
+            <p class="install-alt-label">Or clone the repository with Git (advanced):</p>
+            <div class="code-wrap">
+              <pre class="code-block"><code>git clone https://github.com/Mark-Shun/scene-scout</code></pre>
+              <button type="button" class="copy-btn" data-copy="git clone https://github.com/Mark-Shun/scene-scout">Copy</button>
+            </div>
+          </article>
+
+          <div class="install-step-pair">
+            <article class="install-card">
+              <div class="install-head">
+                <span class="install-badge mono">Step 2</span>
+                <h3>Run the installer</h3>
+              </div>
+              <p>Checks your GPU, VLC installation, and available disk space, then installs the selected backend.</p>
+              <div class="code-wrap">
+                <pre class="code-block"><code>Windows: windows-install.bat
+Linux:   ./linux-install.sh
+macOS:   ./mac-install.command</code></pre>
+                <button type="button" class="copy-btn" data-copy="windows-install.bat">Copy Win</button>
+              </div>
+            </article>
+
+            <figure class="install-shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/install-options.webp" data-caption="Terminal installer detecting GPU hardware, VLC installation, and available disk space">
+              <div class="shot-media">
+                <img src="assets/screenshots/install-options.webp" alt="Scene Scout interactive terminal installer detecting an NVIDIA GeForce RTX 4060 and VLC Player">
+                <span class="zoom-hint">Click to zoom</span>
+              </div>
+              <figcaption class="shot-caption">
+                <strong>Terminal installer</strong>
+                <span>Detects GPU hardware, checks VLC and available disk space, and lets you select an acceleration backend.</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <article class="install-card">
+            <div class="install-head">
+              <span class="install-badge mono">Step 3</span>
+              <h3>Launch</h3>
+            </div>
+            <p>Start the desktop application, or use the matching <code>-cli</code> script for terminal mode.</p>
+            <div class="code-wrap">
+              <pre class="code-block"><code>Windows: windows-scene-scout.bat
+Linux:   ./linux-scene-scout.sh
+macOS:   ./mac-scene-scout.command</code></pre>
+              <button type="button" class="copy-btn" data-copy="windows-scene-scout.bat">Copy Win</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- Section 6: Walkthrough -->
+    <section id="walkthrough" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">05 | Walkthrough</span>
+          <h2 class="section-title">First-time walkthrough</h2>
+          <p class="section-subtitle">The application includes a step-by-step walkthrough guide on first launch, using a bundled Big Buck Bunny clip to demonstrate indexing, searching, and export.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/walkthrough-button.webp" data-caption="Button on the start screen to launch the walkthrough guide">
+            <div class="shot-media">
+              <img src="assets/screenshots/walkthrough-button.webp" alt="Scene Scout start screen highlighting the button to start the walkthrough guide">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>Launch the walkthrough</strong>
+              <span>Start the guided tour directly from the start screen.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card zoomable-shot" tabindex="0" role="button" data-full="assets/screenshots/walkthrough.webp" data-caption="Step-by-step walkthrough overlay guiding you through adding media and searching">
+            <div class="shot-media">
+              <img src="assets/screenshots/walkthrough.webp" alt="Scene Scout walkthrough guide overlay showing a step inside the Queue and Indexing tab">
+              <span class="zoom-hint">Click to zoom</span>
+            </div>
+            <figcaption class="shot-caption">
+              <strong>Guided steps in the app</strong>
+              <span>Interactive callouts cover creating a database, adding a video, and running searches.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- Section 7: Help & About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <article class="info-card">
+            <span class="section-kicker">Help</span>
+            <h2>Help and bug reports</h2>
+            <p>
+              Press <strong>F1</strong> or click <strong>Help</strong> inside Scene Scout to open the usage guide and bug reporter. The bug reporter collects system information and recent logs with local paths and tokens stripped before opening a GitHub issue.
+            </p>
+            <a href="https://github.com/Mark-Shun/scene-scout/issues" class="btn btn-secondary" target="_blank" rel="noopener">
+              Open an Issue on GitHub
+            </a>
+          </article>
+
+          <article class="info-card">
+            <span class="section-kicker">About</span>
+            <h2>Credits and repositories</h2>
+            <p>
+              Created by <strong>Mark-Shun / Sonicfreak1111</strong>. Forked from <a href="https://github.com/Gabrjiele/siglip2-naflex-search" target="_blank" rel="noopener">Gabrjiele's SigLIP 2 NaFlex project</a> and built on Google's SigLIP 2 model.
+            </p>
+            <p class="credits-line">
+              Logo and icon by <a href="https://4miwo.carrd.co/" target="_blank" rel="noopener">Miwo</a> &middot; UV setup help by <a href="https://github.com/Zarxrax" target="_blank" rel="noopener">Zarxrax</a> &middot; Demo clip <em>Big Buck Bunny</em> by Blender Foundation (CC BY 3.0).
+            </p>
+            <div class="mirror-links">
+              <a href="https://github.com/Mark-Shun/scene-scout" class="mirror-chip" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://codeberg.org/Mark-Shun/scene-scout" class="mirror-chip" target="_blank" rel="noopener">Codeberg Mirror</a>
+              <a href="https://gitlab.com/Mark-Shun/scene-scout" class="mirror-chip" target="_blank" rel="noopener">GitLab Mirror</a>
+              <a href="https://www.youtube.com/@sonicfreak1111" class="mirror-chip" target="_blank" rel="noopener">YouTube</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- Section 8: Other Tools -->
+    <section id="tools" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Other Tools</span>
+          <h2 class="section-title">Shoutout to additional tools</h2>
+          <p class="section-subtitle">Related open-source video and editing tools that I worked on.</p>
+        </div>
+
+        <div class="tools-grid">
+          <a href="https://www.amverge.app/" class="tool-card" target="_blank" rel="noopener">
+            <div class="tool-media">
+              <img src="assets/logo/amverge-logo.png" alt="AMVerge">
+            </div>
+            <div class="tool-info">
+              <div class="tool-head">
+                <h3>AMVerge</h3>
+                <span class="tool-link-tag mono">amverge.app &nearr;</span>
+              </div>
+              <p>Desktop application for video and AMV editors covering scene splitting, semantic clip search, organization, and timeline exports.</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/Zarxrax/Sammie-Roto-2" class="tool-card" target="_blank" rel="noopener">
+            <div class="tool-media">
+              <img src="assets/logo/sammie-roto-2-logo.png" alt="Sammie-Roto-2">
+            </div>
+            <div class="tool-info">
+              <div class="tool-head">
+                <h3>Sammie-Roto-2</h3>
+                <span class="tool-link-tag mono">GitHub &nearr;</span>
+              </div>
+              <p>Open-source desktop application for AI-assisted video masking and rotoscoping with multi-object tracking and matte or alpha exports.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Scene Scout is licensed under the <a href="https://github.com/Mark-Shun/scene-scout/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0 License</a>.
+        Created by <a href="https://github.com/Mark-Shun" target="_blank" rel="noopener">Mark-Shun</a> / <a href="https://www.youtube.com/@sonicfreak1111" target="_blank" rel="noopener">Sonicfreak1111</a>.
+      </p>
+      <a href="https://ko-fi.com/sonicfreak1111" class="btn btn-kofi" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        <span>Support on Ko-fi</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview">&times;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightbox-img">
+      <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/main.js"></script>
 </body>
 </html>

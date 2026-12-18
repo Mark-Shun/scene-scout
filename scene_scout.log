@@ -1,0 +1,334 @@
+2026-05-25 19:53:31 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-05-25 19:53:31 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-05-25 19:53:45 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-25 19:59:38 | INFO     | Dummy-6         | scene_manager.py:1335 | Detecting scenes...
+2026-05-25 20:01:57 | INFO     | Dummy-6         | scene_manager.py:1335 | Detecting scenes...
+2026-06-22 20:06:01 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 20:06:01 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 21:20:50 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 21:20:50 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 21:20:54 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:16:28 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:16:28 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:16:31 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:17:04 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:17:04 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:17:08 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:22:15 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:22:15 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:22:18 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:22:44 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:22:44 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:22:47 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:25:11 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:25:11 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:25:14 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:25:44 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:25:44 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:25:47 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:30:45 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:30:45 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:30:49 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:32:32 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:32:32 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:32:35 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 22:33:14 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:33:14 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 22:33:17 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:06:22 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:06:22 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:06:25 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:06:58 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:06:58 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:07:01 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:15:52 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:15:52 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:15:55 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:16:54 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:16:54 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:16:57 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:28:33 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:28:33 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:28:35 | ERROR    | MainThread      | utils.py:70 | Uncaught exception in main thread
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\scenescout.py", line 145, in <module>
+    from gui import SceneScoutApp
+  File "G:\AI\scene-scout\src\gui.py", line 72, in <module>
+    from model_loader import load_siglip_model, get_compute_device, unload_model, TRT_AVAILABLE
+ImportError: cannot import name 'unload_model' from 'model_loader' (G:\AI\scene-scout\src\model_loader.py)
+2026-06-22 23:29:45 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:29:45 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:29:48 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:29:52 | ERROR    | Dummy-1         | workers.py:106 | Unhandled error during background model load initialization
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\workers.py", line 99, in run
+    res = load_siglip_model(
+        self.device_choice,
+        use_trt=self.use_trt,
+        status_callback=self.signals.status_updated.emit,
+    )
+  File "G:\AI\scene-scout\src\model_loader.py", line 192, in load_siglip_model
+    model = AutoModel.from_pretrained(**model_kwargs)
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py", line 394, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\modeling_utils.py", line 4089, in from_pretrained
+    device_map = check_and_set_device_map(device_map)  # warn, error and fix the device map
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\integrations\accelerate.py", line 134, in check_and_set_device_map
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
+2026-06-22 23:37:55 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:37:55 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:37:58 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:49:14 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:49:14 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:49:18 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-22 23:59:59 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-22 23:59:59 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:00:02 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:00:47 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:00:47 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:00:51 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:10:00 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:10:00 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:10:03 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:10:43 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:10:43 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:10:46 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:11:25 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:11:25 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:11:28 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:12:38 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:12:38 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:12:40 | ERROR    | MainThread      | utils.py:70 | Uncaught exception in main thread
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\scenescout.py", line 144, in <module>
+    from gui import SceneScoutApp
+  File "G:\AI\scene-scout\src\gui.py", line 72, in <module>
+    from model_loader import load_siglip_model, get_compute_device, unload_model, TRT_AVAILABLE
+ImportError: cannot import name 'unload_model' from 'model_loader' (G:\AI\scene-scout\src\model_loader.py)
+2026-06-23 00:13:11 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:13:11 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:13:14 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:13:18 | ERROR    | Dummy-1         | workers.py:106 | Unhandled error during background model load initialization
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\workers.py", line 99, in run
+    res = load_siglip_model(
+        self.device_choice,
+        use_trt=self.use_trt,
+        status_callback=self.signals.status_updated.emit,
+    )
+  File "G:\AI\scene-scout\src\model_loader.py", line 192, in load_siglip_model
+    model = AutoModel.from_pretrained(**model_kwargs)
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py", line 394, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\modeling_utils.py", line 4089, in from_pretrained
+    device_map = check_and_set_device_map(device_map)  # warn, error and fix the device map
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\integrations\accelerate.py", line 134, in check_and_set_device_map
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
+2026-06-23 00:14:46 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:14:46 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:14:50 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:14:54 | ERROR    | Dummy-1         | workers.py:106 | Unhandled error during background model load initialization
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\workers.py", line 99, in run
+    res = load_siglip_model(
+        self.device_choice,
+        use_trt=self.use_trt,
+        status_callback=self.signals.status_updated.emit,
+    )
+  File "G:\AI\scene-scout\src\model_loader.py", line 192, in load_siglip_model
+    model = AutoModel.from_pretrained(**model_kwargs)
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py", line 394, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\modeling_utils.py", line 4089, in from_pretrained
+    device_map = check_and_set_device_map(device_map)  # warn, error and fix the device map
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\integrations\accelerate.py", line 134, in check_and_set_device_map
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
+2026-06-23 00:17:05 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:17:05 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:17:09 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:18:23 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:18:23 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:18:26 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:28:50 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:28:50 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:28:54 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:28:58 | ERROR    | Dummy-1         | workers.py:106 | Unhandled error during background model load initialization
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\workers.py", line 99, in run
+    res = load_siglip_model(
+        self.device_choice,
+        use_trt=self.use_trt,
+        status_callback=self.signals.status_updated.emit,
+    )
+  File "G:\AI\scene-scout\src\model_loader.py", line 192, in load_siglip_model
+    model = AutoModel.from_pretrained(**model_kwargs)
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py", line 394, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\modeling_utils.py", line 4089, in from_pretrained
+    device_map = check_and_set_device_map(device_map)  # warn, error and fix the device map
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\integrations\accelerate.py", line 134, in check_and_set_device_map
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
+2026-06-23 00:30:44 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:30:44 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:30:47 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:31:43 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:31:43 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:31:46 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:32:34 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:32:34 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:32:38 | WARNING  | Dummy-2         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:42:24 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:42:24 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:42:27 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:44:16 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:44:16 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:44:19 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 00:44:57 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:44:57 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 00:45:01 | WARNING  | Dummy-2         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:09:05 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:09:05 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:09:07 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:22:41 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:22:41 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:22:45 | WARNING  | Dummy-2         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:23:38 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:23:38 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:23:42 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:40:03 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:40:03 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:40:05 | ERROR    | MainThread      | utils.py:70 | Uncaught exception in main thread
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\scenescout.py", line 144, in <module>
+    from gui import SceneScoutApp
+  File "G:\AI\scene-scout\src\gui.py", line 72, in <module>
+    from model_loader import load_siglip_model, get_compute_device, unload_model, TRT_AVAILABLE
+ImportError: cannot import name 'unload_model' from 'model_loader' (G:\AI\scene-scout\src\model_loader.py)
+2026-06-23 01:40:38 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:40:38 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:40:42 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:40:48 | ERROR    | Dummy-1         | workers.py:106 | Unhandled error during background model load initialization
+Traceback (most recent call last):
+  File "G:\AI\scene-scout\src\workers.py", line 99, in run
+    res = load_siglip_model(
+        self.device_choice,
+        use_trt=self.use_trt,
+        status_callback=self.signals.status_updated.emit,
+    )
+  File "G:\AI\scene-scout\src\model_loader.py", line 192, in load_siglip_model
+    model = AutoModel.from_pretrained(**model_kwargs)
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\models\auto\auto_factory.py", line 394, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\modeling_utils.py", line 4089, in from_pretrained
+    device_map = check_and_set_device_map(device_map)  # warn, error and fix the device map
+  File "G:\AI\scene-scout-dev\.venv\Lib\site-packages\transformers\integrations\accelerate.py", line 134, in check_and_set_device_map
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
+2026-06-23 01:41:42 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:41:42 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:41:46 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:42:32 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:42:32 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:42:36 | WARNING  | Dummy-2         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:56:41 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:56:41 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-23 01:56:44 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-23 01:59:45 | WARNING  | Dummy-4         | warnings.py:110 | G:\AI\scene-scout-dev\.venv\Lib\site-packages\torch_tensorrt\dynamo\utils.py:317: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(inputs),
+
+2026-06-23 01:59:45 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+2026-06-23 01:59:49 | WARNING  | Dummy-4         | logging.py:27 | Profile kMAX values are not self-consistent. arg1_1: tensor volume exceeds 1099511627776, dimensions are [(# 0 (SHAPE arg1_1)),(# 1 (SHAPE arg1_1)),768] Volume exceeds limit In nvinfer1::rt::`anonymous-namespace'::checkVolume at C:\_src\runtime\core\shapeMachine.cpp:468 Instruction: CHECK_VOLUME 1431655765{65536 65536}. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1101
+2026-06-24 23:02:44 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-24 23:02:44 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-24 23:02:48 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-24 23:03:37 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-24 23:03:37 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-24 23:03:41 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-06-24 23:04:28 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-24 23:04:28 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-06-24 23:04:33 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-08-16 19:53:03 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-08-16 19:53:03 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-08-16 19:53:13 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-08-16 19:54:47 | WARNING  | Dummy-4         | warnings.py:110 | G:\AI\scene-scout-dev\.venv\Lib\site-packages\torch_tensorrt\dynamo\utils.py:317: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(inputs),
+
+2026-08-16 19:54:47 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+2026-08-16 19:54:51 | WARNING  | Dummy-4         | logging.py:27 | Profile kMAX values are not self-consistent. arg1_1: tensor volume exceeds 1099511627776, dimensions are [(# 0 (SHAPE arg1_1)),(# 1 (SHAPE arg1_1)),768] Volume exceeds limit In nvinfer1::rt::`anonymous-namespace'::checkVolume at C:\_src\runtime\core\shapeMachine.cpp:468 Instruction: CHECK_VOLUME 1431655765{65536 65536}. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1101
+2026-08-16 19:56:34 | INFO     | Dummy-6         | scene_manager.py:1335 | Detecting scenes...
+2026-08-16 20:03:54 | INFO     | Dummy-8         | scene_manager.py:1335 | Detecting scenes...
+2026-11-13 19:56:12 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-13 19:56:12 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-13 19:56:16 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-15 15:54:00 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-15 15:54:00 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-15 15:54:09 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-20 23:21:23 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-20 23:21:23 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-20 23:21:35 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-24 23:35:55 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-24 23:35:55 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-24 23:35:59 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-24 23:37:02 | WARNING  | Dummy-4         | warnings.py:110 | G:\AI\scene-scout-dev\.venv\Lib\site-packages\torch_tensorrt\dynamo\utils.py:317: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(inputs),
+
+2026-11-24 23:37:02 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+2026-11-24 23:37:06 | WARNING  | Dummy-4         | logging.py:27 | Profile kMAX values are not self-consistent. arg1_1: tensor volume exceeds 1099511627776, dimensions are [(# 0 (SHAPE arg1_1)),(# 1 (SHAPE arg1_1)),768] Volume exceeds limit In nvinfer1::rt::`anonymous-namespace'::checkVolume at C:\_src\runtime\core\shapeMachine.cpp:468 Instruction: CHECK_VOLUME 1431655765{65536 65536}. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1101
+2026-11-24 23:37:22 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+2026-11-24 23:41:27 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-24 23:41:27 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-24 23:41:31 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-24 23:46:04 | WARNING  | Dummy-4         | warnings.py:110 | G:\AI\scene-scout-dev\.venv\Lib\site-packages\torch_tensorrt\dynamo\utils.py:317: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(inputs),
+
+2026-11-24 23:46:04 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+2026-11-24 23:46:08 | WARNING  | Dummy-4         | logging.py:27 | Profile kMAX values are not self-consistent. arg1_1: tensor volume exceeds 1099511627776, dimensions are [(# 0 (SHAPE arg1_1)),(# 1 (SHAPE arg1_1)),768] Volume exceeds limit In nvinfer1::rt::`anonymous-namespace'::checkVolume at C:\_src\runtime\core\shapeMachine.cpp:468 Instruction: CHECK_VOLUME 1431655765{65536 65536}. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1101
+2026-11-25 00:00:27 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+2026-11-25 00:21:36 | WARNING  | MainThread      | aten_ops_converters.py:838 | Unable to import quantization op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-25 00:21:36 | WARNING  | MainThread      | aten_ops_converters.py:871 | Unable to import quantize op. Please install modelopt library (https://github.com/NVIDIA/TensorRT-Model-Optimizer?tab=readme-ov-file#installation) to add support for compiling quantized models
+2026-11-25 00:21:41 | WARNING  | Dummy-1         | _http.py:904 | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-25 00:23:35 | WARNING  | Dummy-4         | warnings.py:110 | G:\AI\scene-scout-dev\.venv\Lib\site-packages\torch_tensorrt\dynamo\utils.py:317: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(inputs),
+
+2026-11-25 00:23:35 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+2026-11-25 00:23:39 | WARNING  | Dummy-4         | logging.py:27 | Profile kMAX values are not self-consistent. arg1_1: tensor volume exceeds 1099511627776, dimensions are [(# 0 (SHAPE arg1_1)),(# 1 (SHAPE arg1_1)),768] Volume exceeds limit In nvinfer1::rt::`anonymous-namespace'::checkVolume at C:\_src\runtime\core\shapeMachine.cpp:468 Instruction: CHECK_VOLUME 1431655765{65536 65536}. In nvinfer1::rt::ShapeMachineRoutine::executeContinuation at C:\_src\runtime\core\shapeMachine.cpp:1101
+2026-11-25 00:25:14 | WARNING  | Dummy-4         | logging.py:27 | WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
